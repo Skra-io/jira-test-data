@@ -119,3 +119,7 @@ It also creates/uses:
 - Auth failures (`401`/`403`): verify API token and account permissions.
 - Field/screen errors (`cannot be set`): ensure the account can manage fields/screens in the target projects.
 - Project create conflicts right after deletion: rerun after a short wait; Jira may still be propagating deletion.
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
