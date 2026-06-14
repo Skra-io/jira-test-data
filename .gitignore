@@ -1,0 +1,12 @@
+__pycache__
+# Python environment files
+/bin
+/include
+/lib
+/lib64
+/pyvenv.cfg
+/venv
+
+.envrc
+.env
+*.log
